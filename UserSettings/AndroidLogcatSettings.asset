@@ -1,0 +1,227 @@
+{
+    "m_SelectedDeviceId": "192.168.0.206:5555",
+    "m_SelectedPackage": {
+        "deviceId": "192.168.0.206:5555",
+        "name": "at.rayman.rpg",
+        "processId": 18841,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownPackagesForSerialization": [
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 24402,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 27202,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 27647,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 28121,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 28412,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 28725,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 29047,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 31250,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 31646,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 17670,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 18210,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 18652,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 20179,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 21782,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 21926,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 22253,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 22727,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 23368,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 25387,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 27401,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 31080,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 2026,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 11116,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 11679,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 15721,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 18388,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.0.206:5555",
+            "name": "at.rayman.rpg",
+            "processId": 18841,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowHeight": 300.0,
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "Behavior": 0
+    },
+    "m_Filter": "",
+    "m_FilterIsRegularExpression": false,
+    "m_SymbolPaths": []
+}
